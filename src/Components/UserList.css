@@ -1,0 +1,66 @@
+/* src/UserList.css */
+
+.user-container {
+  padding: 20px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.loading {
+  color: blue;
+  text-align: center;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
+
+/* Grid layout for users */
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* User card styling */
+.user-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.2s ease-in-out;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.user-card h3 {
+  color: #0077cc;
+  margin-bottom: 8px;
+}
+
+.user-card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.user-card a {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: bold;
+}
+
+.user-card a:hover {
+  text-decoration: underline;
+}
